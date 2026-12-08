@@ -118,8 +118,9 @@ jobs:
           cd ${GITHUB_WORKSPACE}/pySHiELD
           export FV3_DACEMODE=BuildAndRun
           export NDSL_LITERAL_PRECISION=64
-          export OMP_NUM_THREADS=10
           export NDSL_LOGLEVEL=Debug
+          export OMP_NUM_THREADS=1
+          export GT4PY_COMPILE_OPT_LEVEL=0
           pytest \
             -vvv -x -s --data_path=${{ env.TEST_DATA_PATH }} \
             --backend=orch:dace:cpu:KIJ \
