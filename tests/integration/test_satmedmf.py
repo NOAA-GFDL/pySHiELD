@@ -6,9 +6,16 @@ import xarray as xr
 
 import ndsl.constants as constants
 import pyshield.constants as physcons
-from ndsl import NullComm, Quantity, QuantityFactory, StencilFactory, TileCommunicator
+from ndsl import (
+    Backend,
+    NullComm,
+    Quantity,
+    QuantityFactory,
+    StencilFactory,
+    TileCommunicator,
+    backend_python,
+)
 from ndsl.boilerplate import get_factories_single_tile
-from ndsl.config import Backend, backend_python
 from ndsl.grid import (
     AngleGridData,
     ContravariantGridData,

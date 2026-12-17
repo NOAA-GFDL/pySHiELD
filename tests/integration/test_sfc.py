@@ -7,6 +7,7 @@ import xarray as xr
 import ndsl.constants as constants
 import pyshield.constants as physcons
 from ndsl import (
+    Backend,
     CompilationConfig,
     GridIndexing,
     NullComm,
@@ -17,7 +18,6 @@ from ndsl import (
     SubtileGridSizer,
     TileCommunicator,
 )
-from ndsl.config import Backend
 from ndsl.constants import I_DIM, J_DIM, K_DIM, K_INTERFACE_DIM
 from ndsl.dsl.typing import Float, Int
 from ndsl.grid import (
