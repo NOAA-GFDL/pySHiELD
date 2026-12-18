@@ -5,9 +5,15 @@ import numpy as np
 import pytest
 import xarray as xr
 
-from ndsl import NullComm, Quantity, QuantityFactory, TileCommunicator
+from ndsl import (
+    Backend,
+    NullComm,
+    Quantity,
+    QuantityFactory,
+    TileCommunicator,
+    backend_python,
+)
 from ndsl.boilerplate import get_factories_single_tile
-from ndsl.config import Backend, backend_python
 from ndsl.grid import (
     AngleGridData,
     ContravariantGridData,
